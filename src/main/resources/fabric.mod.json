@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ahsniper",
+  "version": "${version}",
+  "name": "Auction House Sniper",
+  "description": "Watches Auction House GUIs for listings that match your item profiles. Check your server's rules before enabling auto-buy.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.ahsniper.AhSniperClient"],
+    "modmenu": ["dev.ahsniper.compat.ModMenuIntegration"]
+  },
+  "mixins": ["ahsniper.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*", "sodium": "*" }
+}
